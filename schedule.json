@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T02:09:57Z",
+ "updatedAt": "2026-11-30T02:40:07Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -624,13 +624,12 @@
   {
    "d": "2026-11-29",
    "start": "21:18",
-   "dur": null,
+   "dur": 322,
    "title": "New mic + huge announcement",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🦃 NEW MIC🦃 HUGE ANNOUNCEMENT  🦃 LOOKING AT EATS 🦃 TIERLISTS 🦃 REACTS MAYBE🦃",
-   "seen": "2026-11-30T02:09:57Z",
    "peak": 6811,
    "vod": "https://www.twitch.tv/videos/2944693793"
   },
