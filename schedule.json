@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T03:59:10Z",
+ "updatedAt": "2026-12-01T04:20:20Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -636,13 +636,12 @@
   {
    "d": "2026-11-30",
    "start": "21:01",
-   "dur": null,
+   "dur": 439,
    "title": "Gamer day + resident evil 8 continued",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🦃 GAMER DAY 🦃RESIDENT EVIL 8 CONTINUED  🦃RIP BIG BOOBA MOMMY :( 🦃 MAYBE STUFF LATER🦃 LOCKED IN🦃",
-   "seen": "2026-12-01T03:59:10Z",
    "peak": 211,
    "vod": "https://www.twitch.tv/videos/2945567376"
   },
