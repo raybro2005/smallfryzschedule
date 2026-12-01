@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:00:40Z",
+ "updatedAt": "2026-12-01T22:01:59Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -658,44 +658,55 @@
    "vod": "https://www.twitch.tv/videos/2946486475"
   },
   {
-   "d": "2026-12-02",
-   "start": "21:00",
+   "d": "2026-12-03",
+   "start": null,
    "dur": null,
    "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
+   "source": "fryz",
+   "title": "Spotify Wrapped reacts",
+   "tags": [
+    "Music",
+    "Reacts"
+   ],
+   "note": "From Fryz's schedule."
   },
   {
    "d": "2026-12-04",
    "start": "21:00",
    "dur": null,
    "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
+   "source": "fryz",
+   "title": "Minecraft Block Wars practice",
+   "tags": [
+    "Minecraft",
+    "Blockwars"
+   ],
+   "note": "From Fryz's schedule."
   },
   {
    "d": "2026-12-05",
    "start": "21:00",
    "dur": null,
    "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
+   "source": "fryz",
+   "title": "Chess",
+   "tags": [
+    "Chess"
+   ],
+   "note": "From Fryz's schedule."
   },
   {
    "d": "2026-12-06",
    "start": "21:00",
    "dur": null,
    "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
+   "source": "fryz",
+   "title": "Minecraft Block Wars",
+   "tags": [
+    "Minecraft",
+    "Blockwars"
+   ],
+   "note": "From Fryz's schedule."
   },
   {
    "d": "2026-12-07",
@@ -838,6 +849,13 @@
    "to": "2026-11-28",
    "title": "Days off: birthday",
    "note": "No streams for two days, he's off for a birthday.",
+   "off": true
+  },
+  {
+   "from": "2026-12-02",
+   "to": "2026-12-02",
+   "title": "Day off",
+   "note": "No stream today.",
    "off": true
   }
  ]
