@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T02:20:41Z",
+ "updatedAt": "2026-12-02T02:32:49Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -647,13 +647,12 @@
   {
    "d": "2026-12-01",
    "start": "21:11",
-   "dur": null,
+   "dur": 322,
    "title": "Chat song battles + music reacaps 1st of da month",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🎷 CHAT SONG BATTLES 🎷MUSIC REACAPS 1ST OF DA MONTH  🎷DAILY GAMES🎷BLOCK WARS SOON🎷 LOCKED IN🎷",
-   "seen": "2026-12-02T02:20:41Z",
    "peak": 117,
    "vod": "https://www.twitch.tv/videos/2946486475"
   },
