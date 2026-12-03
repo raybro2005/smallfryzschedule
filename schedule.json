@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T11:35:22Z",
+ "updatedAt": "2026-12-03T20:20:14Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -656,16 +656,16 @@
   },
   {
    "d": "2026-12-03",
-   "start": null,
+   "start": "20:18",
    "dur": null,
-   "planned": true,
-   "source": "fryz",
-   "title": "Spotify Wrapped reacts",
+   "title": "Chat spotify wrapped review + song battles",
    "tags": [
-    "Music",
-    "Reacts"
+    "Just Chatting"
    ],
-   "note": "From Fryz's schedule."
+   "raw": "🎺CHAT SPOTIFY WRAPPED REVIEW 🎺 SONG BATTLES 🎺NEW SONG REQUESTS🎺NEW ALERTS🎺RIP !SR🎺",
+   "seen": "2026-12-03T20:20:14Z",
+   "peak": 5,
+   "vod": "https://www.twitch.tv/videos/2948271930"
   },
   {
    "d": "2026-12-04",
