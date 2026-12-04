@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:00:20Z",
+ "updatedAt": "2026-12-04T21:25:10Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -667,16 +667,16 @@
   },
   {
    "d": "2026-12-04",
-   "start": "21:00",
+   "start": "21:22",
    "dur": null,
-   "planned": true,
-   "source": "fryz",
-   "title": "Minecraft Block Wars practice",
+   "title": "Blockwars practice w/ chat + minecrafting it",
    "tags": [
-    "Minecraft",
-    "Blockwars"
+    "Just Chatting"
    ],
-   "note": "From Fryz's schedule."
+   "raw": "⛏️BLOCKWARS PRACTICE w/ CHAT⛏️MINECRAFTING IT ⛏️LOCKED IN⛏️I KILLED FEINBERG ONE TIME BTW⛏️RIP !SR⛏️",
+   "seen": "2026-12-04T21:25:10Z",
+   "peak": 3,
+   "vod": "https://www.twitch.tv/videos/2949247016"
   },
   {
    "d": "2026-12-05",
