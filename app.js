@@ -51,6 +51,7 @@ function cleanStream(o){
   const note=str(o.note,300); if(note)out.note=note;
   const raw=str(o.raw,300); if(raw)out.raw=raw;
   if(typeof o.vod==="string"&&RX_VOD.test(o.vod))out.vod=o.vod;
+  if(typeof o.yt==="string"&&/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(o.yt))out.yt=o.yt;
   if(typeof o.img==="string"&&/^art\/[a-z0-9_-]{1,40}\.(png|webp|jpg|svg)$/.test(o.img))out.img=o.img;
   return out;
 }
@@ -205,8 +206,10 @@ function renderDetail(){
     const range=e.from===e.to?"One day":`${fmtShort(e.from)} – ${fmtShort(e.to)}`;
     h+=`<div class="entry"><span class="chip event">${e.off?"Day off":"Event"} · ${range}</span><h3>${esc(e.title)}</h3>${e.note?`<p style="margin:0;font-size:.92rem">${esc(e.note)}</p>`:""}</div>`;
   });
-  const vod=list.find(s=>s.vod&&!s.planned&&s.dur!==null); // a finished stream links to its VOD instead of the channel
-  h+=vod?`<a class="watch" href="${esc(vod.vod)}" target="_blank" rel="noopener noreferrer">Watch the VOD →</a>`
+  // a finished stream links to its YouTube VOD, or its Twitch VOD until the YouTube one is up
+  const done=list.filter(s=>!s.planned&&s.dur!==null), ytv=done.find(s=>s.yt), vod=done.find(s=>s.vod);
+  h+=ytv?`<a class="watch" href="${esc(ytv.yt)}" target="_blank" rel="noopener noreferrer">Watch the VOD on YouTube →</a>`
+    :vod?`<a class="watch" href="${esc(vod.vod)}" target="_blank" rel="noopener noreferrer">Watch the VOD on Twitch →</a>`
         :`<a class="watch" href="https://www.twitch.tv/smallfryz" target="_blank" rel="noopener noreferrer">Pull up on Twitch →</a>`;
   $("detail").innerHTML=h;
 }

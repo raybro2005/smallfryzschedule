@@ -84,6 +84,16 @@ You don't do anything. When he goes live, the checker looks for a planned entry 
 
 So enter the date the stream starts **in UTC**. In winter, anything he starts after 5:00 PM Edmonton time is already the next day in UTC. If you put it on the wrong day, the real stream still shows up on its own day, and the leftover planned entry is removed once the day has passed.
 
+## Linking a YouTube VOD by hand
+
+Past streams link to his VOD channel (youtube.com/@smallfryzVODS). The checker links new uploads on its own when the YouTube title shares enough words with the stream title. If one gets missed or linked to the wrong day, find that day's block and add or fix this line, using the video's normal watch link:
+
+```
+   "yt": "https://www.youtube.com/watch?v=VIDEOID",
+```
+
+The checker never changes a link that's already there. Days without a YouTube link fall back to the Twitch VOD while Twitch still has it.
+
 ## Fixing a title
 
 Search the file (Ctrl+F) for the date, e.g. `"d": "2026-11-19"`, and change the text inside the quotes after `"title":`. Leave `"raw"` alone, since that's his original Twitch title.

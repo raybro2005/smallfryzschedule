@@ -179,6 +179,51 @@ if (vods) {
   summary(`VODs: **${byDay.size}** day(s) with a VOD on Twitch.`);
 } else summary("VODs: couldn't be read this time.");
 
+// ---- YouTube VODs (his VOD channel) for past streams ----
+// The channel's RSS feed lists its 15 newest uploads. A new upload is linked to a finished stream from the
+// 5 days before it went up that has no YouTube link yet, when their titles share enough words.
+// Links already set (including ones matched by hand) are never changed.
+const YT_CHANNEL = "UCLtLRE5AiqN7PRsbxiLIWcg";
+async function youtubeFeed() {
+  try {
+    const r = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${YT_CHANNEL}`);
+    if (!r.ok) return null;
+    const xml = await r.text();
+    const dec = t => t.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    return [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(m => ({
+      id: (/<yt:videoId>([\w-]{11})<\/yt:videoId>/.exec(m[1]) || [])[1],
+      published: (/<published>([^<]+)<\/published>/.exec(m[1]) || [])[1],
+      title: dec((/<title>([^<]*)<\/title>/.exec(m[1]) || [])[1] || ""),
+    })).filter(v => v.id && v.published);
+  } catch { return null; }
+}
+const STOP = new Set("the and with vod day yapping some maybe later after then stream part chat late locked subs".split(" "));
+const words = t => new Set((t || "").toLowerCase().replace(/reacap/g, "recap").match(/[a-z0-9]+/g)?.filter(w => w.length > 2 && !STOP.has(w)) || []);
+const yt = await youtubeFeed();
+if (yt) {
+  const used = new Set(j.streams.map(x => x.yt).filter(Boolean));
+  const pairs = [];
+  for (const v of yt) {
+    const url = `https://www.youtube.com/watch?v=${v.id}`;
+    if (used.has(url)) continue;
+    const pub = Date.parse(v.published), vw = words(v.title);
+    for (const x of j.streams) {
+      if (x.planned || x.yt || x.dur == null || !x.start) continue;
+      const end = Date.parse(`${x.d}T${x.start}:00Z`) + x.dur * 60000;
+      if (end > pub || pub - end > 5 * 864e5) continue;
+      const sw = words(`${x.raw || ""} ${x.title} ${(x.tags || []).join(" ")}`);
+      const shared = [...vw].filter(w => sw.has(w)).length;
+      const score = shared / Math.max(1, Math.min(vw.size, sw.size));
+      if (shared >= 2 && score >= 0.34) pairs.push({ score, x, url });
+    }
+  }
+  pairs.sort((a, b) => b.score - a.score);
+  let n = 0;
+  for (const p of pairs) if (!p.x.yt && !used.has(p.url)) { p.x.yt = p.url; used.add(p.url); n++; }
+  if (n) { important = true; note = note || `YouTube VODs linked (${n})`; }
+  summary(`YouTube: ${yt.length} recent upload(s) checked, ${n} newly linked.`);
+} else summary("YouTube: feed couldn't be read this time.");
+
 if (!important) { writeFileSync(STATE, JSON.stringify({ live: !!live, changed: false })); console.log(live ? "Live, nothing new to save yet." : "Offline, nothing to update."); process.exit(0); }
 j.updatedAt = iso(now);
 j.streams.sort((a, b) => (a.d + (a.start || "99")).localeCompare(b.d + (b.start || "99")));
