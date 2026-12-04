@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T00:54:59Z",
+ "updatedAt": "2026-12-04T00:58:01Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -657,13 +657,12 @@
   {
    "d": "2026-12-03",
    "start": "20:18",
-   "dur": null,
+   "dur": 280,
    "title": "Chat spotify wrapped review + song battles",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🎺CHAT SPOTIFY WRAPPED REVIEW 🎺 SONG BATTLES 🎺NEW SONG REQUESTS🎺NEW ALERTS🎺RIP !SR🎺",
-   "seen": "2026-12-04T00:54:59Z",
    "peak": 185,
    "vod": "https://www.twitch.tv/videos/2948271930"
   },
