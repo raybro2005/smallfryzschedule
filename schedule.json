@@ -676,7 +676,8 @@
    "raw": "⛏️BLOCKWARS PRACTICE w/ CHAT⛏️MINECRAFTING IT ⛏️LOCKED IN⛏️I KILLED FEINBERG ONE TIME BTW⛏️RIP !SR⛏️",
    "seen": "2026-12-04T22:55:44Z",
    "peak": 124,
-   "vod": "https://www.twitch.tv/videos/2949247016"
+   "vod": "https://www.twitch.tv/videos/2949247016",
+   "img": "art/blockwars.png"
   },
   {
    "d": "2026-12-05",
@@ -701,7 +702,8 @@
     "Minecraft",
     "Blockwars"
    ],
-   "note": "From Fryz's schedule."
+   "note": "From Fryz's schedule.",
+   "img": "art/blockwars.png"
   },
   {
    "d": "2026-12-07",

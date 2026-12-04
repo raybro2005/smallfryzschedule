@@ -88,9 +88,10 @@ if (live) {
   const day = ymd(start);
   let s = j.streams.find(x => x.d === day && !x.planned);
   if (!s) {
-    // a planned entry for that day becomes the real stream
+    // a planned entry for that day becomes the real stream (keeping a logo added by hand)
+    const img = j.streams.find(x => x.d === day && x.planned && x.img)?.img;
     j.streams = j.streams.filter(x => !(x.d === day && x.planned));
-    s = { d: day, start: hm(start), dur: null, title: cleanTitle(live.title), tags: live.game_name ? [live.game_name] : [], raw: stripCommands(live.title) };
+    s = { d: day, start: hm(start), dur: null, title: cleanTitle(live.title), tags: live.game_name ? [live.game_name] : [], raw: stripCommands(live.title), ...(img ? { img } : {}) };
     j.streams.push(s);
     important = true; note = "went live";
   } else if (s.dur !== null) {

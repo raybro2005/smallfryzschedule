@@ -282,3 +282,9 @@ legend{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;text-trans
 
 /* footer text in the handwritten face, like the guide */
 footer p{font-family:var(--f-display);font-weight:400;line-height:1.55}
+
+/* event logos: stuck on like stickers (a corner sticker on the calendar, a bigger one in the day card) */
+.cellart{position:absolute;top:-4%;right:-6%;z-index:4;width:52%;max-width:52px;transform:rotate(9deg);pointer-events:none;
+  filter:drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(1px 2px 1px rgba(0,0,0,.25))}
+.entryart{display:block;width:62%;max-width:180px;margin:10px 0 4px 4px;transform:rotate(-3deg);
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(1px 3px 2px rgba(0,0,0,.22))}

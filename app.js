@@ -51,6 +51,7 @@ function cleanStream(o){
   const note=str(o.note,300); if(note)out.note=note;
   const raw=str(o.raw,300); if(raw)out.raw=raw;
   if(typeof o.vod==="string"&&RX_VOD.test(o.vod))out.vod=o.vod;
+  if(typeof o.img==="string"&&/^art\/[a-z0-9_-]{1,40}\.(png|webp|jpg|svg)$/.test(o.img))out.img=o.img;
   return out;
 }
 function cleanEvent(o){
@@ -155,6 +156,7 @@ function render(){
     if((st==="untracked"||st==="unknown")&&c.inMonth&&!evs.length&&hash(c.k+"d")%3===0)
       inner+=`<span class="doodle" style="--src:url(${DOODLES[hash(c.k)%DOODLES.length]})"></span>`;
     inner+=`<span class="num">${c.day}</span>`;
+    {const a=list.find(s=>s.img); if(a)inner+=`<img class="cellart" src="${esc(a.img)}" alt="">`;}
     const label=`${c.k}: ${st==="stream"?list.map(s=>s.title).join(", "):st==="off"?"no stream":"no record"}${evs.length?", event: "+evs.map(e=>e.title).join(", "):""}`;
     html+=`<button class="${cls.join(" ")}" data-k="${c.k}" aria-label="${esc(label)}">${inner}</button>`;
     if(c.inMonth){list.forEach(s=>{if(s.planned)upcoming++;else{streamed++;mins+=s.dur||0;if(lockedIn(s.raw))locked++}})}
@@ -191,7 +193,7 @@ function renderDetail(){
     if(s.peak)rows+=`<dt>Peak</dt><dd>${s.peak.toLocaleString()} viewers</dd>`;
     if(s.with&&s.with.length)rows+=`<dt>With</dt><dd>${s.with.map(n=>`<a href="${esc(twitchUrl(n))}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>`).join(", ")}</dd>`;
     const g=subGoal(s.raw);
-    h+=`<div class="entry">${chip}<h3>${esc(s.title)}${lockedIn(s.raw)?` <span class="stamp" title="He said it in the title">locked in</span>`:""}</h3>${rows?`<dl>${rows}</dl>`:""}`;
+    h+=`<div class="entry">${chip}${s.img?`<img class="entryart" src="${esc(s.img)}" alt="">`:""}<h3>${esc(s.title)}${lockedIn(s.raw)?` <span class="stamp" title="He said it in the title">locked in</span>`:""}</h3>${rows?`<dl>${rows}</dl>`:""}`;
     if(g)h+=meter(g);
     if(s.tags&&s.tags.length)h+=`<div class="tags">${s.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`;
     const note=(s.note||"").replace(/\s*Sub goal in the title:[^.]*\.?/i,"").trim(); // the meter already shows it
