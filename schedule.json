@@ -255,8 +255,7 @@
     "Reacts"
    ],
    "title": "Huge gamba stream + reacts day",
-   "vod": "https://www.twitch.tv/videos/2896370788",
-   "yt": "https://www.youtube.com/watch?v=qTkRRCbAqKU"
+   "vod": "https://www.twitch.tv/videos/2896370788"
   },
   {
    "d": "2026-10-10",
@@ -358,7 +357,7 @@
    "peak": 201,
    "note": "Hidden Gem campaigning.",
    "vod": "https://www.twitch.tv/videos/2904506979",
-   "yt": "https://www.youtube.com/watch?v=xv1zy_kOoJI"
+   "yt": "https://www.youtube.com/watch?v=qTkRRCbAqKU"
   },
   {
    "d": "2026-10-19",
@@ -385,7 +384,8 @@
    "raw": "🐈!VOTE🐈COOPER STREAM🐈GET IN HERE🐈HIDDEN GEM NOMINEE🐈 LOCKED IN🐈",
    "peak": 232,
    "note": "Hidden Gem nominee.",
-   "vod": "https://www.twitch.tv/videos/2907090019"
+   "vod": "https://www.twitch.tv/videos/2907090019",
+   "yt": "https://www.youtube.com/watch?v=xv1zy_kOoJI"
   },
   {
    "d": "2026-10-22",
@@ -558,16 +558,16 @@
   {
    "d": "2026-11-15",
    "start": "00:00",
-   "dur": 53,
+   "dur": 164,
    "title": "TwitchCon IRL",
    "tags": [
     "IRL"
    ],
    "raw": "💎 HIDDEN GEM 2026! 🌴 WE'RE AT TWITCHCON 🏆 IRL SOON!? 🍃 BEST COMMUNITY ON TWITCH 🖥️",
    "peak": 221,
-   "note": "Short IRL stream from TwitchCon San Diego during the L.A. trip. Hidden Gem 2026.",
+   "note": "Two IRL streams from TwitchCon San Diego during the L.A. trip: a short one at 00:00 UTC (53 min) and the main one at 20:48 UTC (1 h 51 min). Hidden Gem 2026.",
    "vod": "https://www.twitch.tv/videos/2929954470",
-   "yt": "https://www.youtube.com/watch?v=77RC69fK5lc"
+   "yt": "https://www.youtube.com/watch?v=pUjTemjZQIk"
   },
   {
    "d": "2026-11-18",
@@ -645,7 +645,9 @@
    ],
    "raw": "🚓YAPPING TO CHAT🚓GTA 6 SLOWRUN🚓SPOILER = DESIMATION🚓SECRET WEDNESDAY STREAM🚓LETS GOOOO🚓",
    "peak": 92,
-   "vod": "https://www.twitch.tv/videos/2940796247"
+   "vod": "https://www.twitch.tv/videos/2940796247",
+   "yt": "https://www.youtube.com/watch?v=LyGWCKlg2T4",
+   "note": "Two parts: 21:43 and 23:05 UTC; part 1 is on YouTube as \"wonderhop + krillion w/ chat\"."
   },
   {
    "d": "2026-11-26",
