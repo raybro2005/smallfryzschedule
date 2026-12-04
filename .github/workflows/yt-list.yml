@@ -14,5 +14,5 @@ jobs:
           pip install -q yt-dlp
           for tab in videos streams; do
             echo "== $tab =="
-            yt-dlp --skip-download --ignore-errors --no-warnings --print "%(id)s|%(upload_date)s|%(release_timestamp)s|%(duration)s|%(title)s" "https://www.youtube.com/channel/UCLtLRE5AiqN7PRsbxiLIWcg/$tab" || true
+            yt-dlp --flat-playlist --ignore-errors --no-warnings --print "%(id)s|%(upload_date)s|%(release_timestamp)s|%(duration)s|%(title)s" "https://www.youtube.com/channel/UCLtLRE5AiqN7PRsbxiLIWcg/$tab" || true
           done
