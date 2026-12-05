@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T21:00:18Z",
+ "updatedAt": "2026-12-05T21:55:11Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -726,16 +726,17 @@
   },
   {
    "d": "2026-12-05",
-   "start": "21:00",
+   "start": "21:53",
    "dur": null,
-   "planned": true,
-   "source": "fryz",
-   "title": "Chess",
+   "title": "Token hunting w/ viewers + chess later",
    "tags": [
-    "Chess"
+    "Just Chatting"
    ],
-   "note": "From Fryz's schedule.",
-   "img": "art/chess-knight.png"
+   "raw": "🪎TOKEN HUNTING w/ VIEWERS🪎CHESS LATER  🪎TTT PARTNER 🪎SHORT STREAM🪎BLOCKWARS TOMORROW🪎",
+   "img": "art/chess-knight.png",
+   "seen": "2026-12-05T21:55:11Z",
+   "peak": 5,
+   "vod": "https://www.twitch.tv/videos/2950406587"
   },
   {
    "d": "2026-12-06",
