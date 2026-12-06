@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:50:21Z",
+ "updatedAt": "2026-12-06T23:17:35Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -739,14 +739,13 @@
   {
    "d": "2026-12-06",
    "start": "18:56",
-   "dur": null,
+   "dur": 262,
    "title": "Blockwars + winners pov",
    "tags": [
     "Minecraft"
    ],
    "raw": "🟪BLOCKWARS🟪 WINNERS POV🟪KILLED FEINBERG THAT ONE TIME🟪PURPLE PELICANS🟪LOCKED IN🟪 @arky @ferremc @purpled @pge4 🟪 !youtube !discord",
    "img": "art/blockwars.png",
-   "seen": "2026-12-06T22:50:21Z",
    "peak": 118,
    "vod": "https://www.twitch.tv/videos/2951285212"
   },
