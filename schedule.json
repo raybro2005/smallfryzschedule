@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T01:11:28Z",
+ "updatedAt": "2026-12-06T01:35:38Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -727,14 +727,13 @@
   {
    "d": "2026-12-05",
    "start": "21:53",
-   "dur": null,
+   "dur": 223,
    "title": "Token hunting w/ viewers + chess later",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🪎TOKEN HUNTING w/ VIEWERS🪎CHESS LATER  🪎TTT PARTNER 🪎SHORT STREAM🪎BLOCKWARS TOMORROW🪎",
    "img": "art/chess-knight.png",
-   "seen": "2026-12-06T01:11:28Z",
    "peak": 127,
    "vod": "https://www.twitch.tv/videos/2950406587"
   },
