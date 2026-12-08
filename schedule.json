@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T01:05:57Z",
+ "updatedAt": "2026-12-08T01:15:02Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -752,13 +752,12 @@
   {
    "d": "2026-12-07",
    "start": "21:08",
-   "dur": null,
+   "dur": 247,
    "title": "Important reacts day + geogessur practice w/ g",
    "tags": [
     "Just Chatting"
    ],
    "raw": "😱IMPORTANT REACTS DAY😱GEOGESSUR PRACTICE w/ G😱WEB GAMES LATER😱LOCKED IN😱UNDEFEATED BLOCKWARS CHAMPION😱!youtube !discord",
-   "seen": "2026-12-08T01:05:57Z",
    "peak": 102,
    "vod": "https://www.twitch.tv/videos/2952297595"
   },
