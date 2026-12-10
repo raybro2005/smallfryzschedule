@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:37:12Z",
+ "updatedAt": "2026-12-10T01:40:15Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -763,13 +763,12 @@
   {
    "d": "2026-12-09",
    "start": "22:02",
-   "dur": null,
+   "dur": 218,
    "title": "I love this community + 3",
    "tags": [
     "Just Chatting"
    ],
    "raw": "I love this community <3 (non parasocially)",
-   "seen": "2026-12-10T01:37:12Z",
    "peak": 187,
    "vod": "https://www.twitch.tv/videos/2954165769"
   },
