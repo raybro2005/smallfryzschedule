@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:15:13Z",
+ "updatedAt": "2026-12-11T21:00:19Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -782,16 +782,6 @@
    "peak": 54
   },
   {
-   "d": "2026-12-11",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
    "d": "2026-12-12",
    "start": "21:00",
    "dur": null,
@@ -923,6 +913,16 @@
   },
   {
    "d": "2026-12-30",
+   "start": "21:00",
+   "dur": null,
+   "planned": true,
+   "source": "twitch",
+   "title": "Scheduled stream",
+   "tags": [],
+   "note": "From his Twitch schedule."
+  },
+  {
+   "d": "2027-01-01",
    "start": "21:00",
    "dur": null,
    "planned": true,
