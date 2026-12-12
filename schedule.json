@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T03:36:48Z",
+ "updatedAt": "2026-12-12T03:42:52Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -784,13 +784,12 @@
   {
    "d": "2026-12-11",
    "start": "22:20",
-   "dur": null,
+   "dur": 323,
    "title": "Reacts + trailers",
    "tags": [
     "Just Chatting"
    ],
    "raw": "👀REACTS 👀 TRAILERS 👀 ATTACK ON TITAN GAME!👀 DOING WHAT I WANT 👀 SHORT BREAK SOON 👀",
-   "seen": "2026-12-12T03:36:48Z",
    "peak": 183,
    "vod": "https://www.twitch.tv/videos/2956028137"
   },
