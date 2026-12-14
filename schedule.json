@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:20:15Z",
+ "updatedAt": "2026-12-14T14:59:00Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -793,56 +793,6 @@
    "vod": "https://www.twitch.tv/videos/2956028137"
   },
   {
-   "d": "2026-12-14",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
-   "d": "2026-12-16",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
-   "d": "2026-12-18",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
-   "d": "2026-12-19",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
-   "d": "2026-12-20",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
    "d": "2026-12-21",
    "start": "21:00",
    "dur": null,
@@ -980,6 +930,13 @@
    "to": "2026-12-02",
    "title": "Day off",
    "note": "No stream today.",
+   "off": true
+  },
+  {
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "title": "Short break",
+   "note": "Taking the week off. If he does go live, it'll show up here.",
    "off": true
   }
  ]
