@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:59:00Z",
+ "updatedAt": "2026-12-14T21:00:24Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -884,6 +884,16 @@
   },
   {
    "d": "2027-01-03",
+   "start": "21:00",
+   "dur": null,
+   "planned": true,
+   "source": "twitch",
+   "title": "Scheduled stream",
+   "tags": [],
+   "note": "From his Twitch schedule."
+  },
+  {
+   "d": "2027-01-04",
    "start": "21:00",
    "dur": null,
    "planned": true,
