@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T23:33:29Z",
+ "updatedAt": "2026-12-20T23:51:36Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -790,13 +790,12 @@
   {
    "d": "2026-12-20",
    "start": "18:38",
-   "dur": null,
+   "dur": 314,
    "title": "It is fine now, why? because i am here + return stream",
    "tags": [
     "Just Chatting"
    ],
    "raw": "⭐ IT IS FINE NOW, WHY? BECAUSE I AM HERE⭐RETURN STREAM ⭐ COC X CLOAK CHARITY STREAM ⭐ BIG THINGS ON THE WAY ⭐",
-   "seen": "2026-12-20T23:33:29Z",
    "peak": 86,
    "vod": "https://www.twitch.tv/videos/2964226708",
    "img": "art/diamond-sword-px.png"
