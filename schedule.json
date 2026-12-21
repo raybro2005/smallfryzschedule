@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T07:30:21Z",
+ "updatedAt": "2026-12-21T21:00:26Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -800,16 +800,6 @@
    "img": "art/diamond-sword-px.png"
   },
   {
-   "d": "2026-12-21",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
    "d": "2026-12-23",
    "start": "21:00",
    "dur": null,
@@ -941,6 +931,16 @@
   },
   {
    "d": "2027-01-10",
+   "start": "21:00",
+   "dur": null,
+   "planned": true,
+   "source": "twitch",
+   "title": "Scheduled stream",
+   "tags": [],
+   "note": "From his Twitch schedule."
+  },
+  {
+   "d": "2027-01-11",
    "start": "21:00",
    "dur": null,
    "planned": true,
