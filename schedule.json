@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:00:26Z",
+ "updatedAt": "2026-12-21T21:10:41Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -798,6 +798,19 @@
    "peak": 86,
    "vod": "https://www.twitch.tv/videos/2964226708",
    "img": "art/diamond-sword-px.png"
+  },
+  {
+   "d": "2026-12-21",
+   "start": "21:07",
+   "dur": null,
+   "title": "We are back + short reacts",
+   "tags": [
+    "Just Chatting"
+   ],
+   "raw": "🎈 WE ARE BACK🎈SHORT REACTS🎈 RESIDENT EVIL VII DLC🎈DIAMOND PUSH IN OW🎈",
+   "seen": "2026-12-21T21:10:41Z",
+   "peak": 34,
+   "vod": "https://www.twitch.tv/videos/2965248499"
   },
   {
    "d": "2026-12-23",
