@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:06:55Z",
+ "updatedAt": "2026-12-24T01:37:09Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -826,13 +826,12 @@
   {
    "d": "2026-12-23",
    "start": "21:32",
-   "dur": null,
+   "dur": 245,
    "title": "Almost at sub goal + gamba w/ chat",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🎰ALMOST AT SUB GOAL🎰GAMBA w/ CHAT 🎰TAG🎰GAMES🎰LOCKED IN🎰35% OFF GIFTED SUBS🎰LOCKED IN🎰",
-   "seen": "2026-12-24T01:06:55Z",
    "peak": 225,
    "vod": "https://www.twitch.tv/videos/2967107969"
   },
