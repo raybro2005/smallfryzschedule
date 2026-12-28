@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T02:07:51Z",
+ "updatedAt": "2026-12-28T21:00:35Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -858,16 +858,6 @@
    "vod": "https://www.twitch.tv/videos/2970597992"
   },
   {
-   "d": "2026-12-28",
-   "start": "21:00",
-   "dur": null,
-   "planned": true,
-   "source": "twitch",
-   "title": "Scheduled stream",
-   "tags": [],
-   "note": "From his Twitch schedule."
-  },
-  {
    "d": "2026-12-30",
    "start": "21:00",
    "dur": null,
@@ -999,6 +989,16 @@
   },
   {
    "d": "2027-01-17",
+   "start": "21:00",
+   "dur": null,
+   "planned": true,
+   "source": "twitch",
+   "title": "Scheduled stream",
+   "tags": [],
+   "note": "From his Twitch schedule."
+  },
+  {
+   "d": "2027-01-18",
    "start": "21:00",
    "dur": null,
    "planned": true,
