@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T01:52:37Z",
+ "updatedAt": "2026-12-30T02:04:43Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -859,13 +859,12 @@
   {
    "d": "2026-12-29",
    "start": "21:04",
-   "dur": null,
+   "dur": 301,
    "title": "Mcsr + first time playing",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🟦MCSR🟦FIRST TIME PLAYING🟦BETTER THAN LUDWIG🟦BEATING RESIDENT EVIL🟦OVERWATCH LATER?🟦35% OFF GIFTED SUBS🟦",
-   "seen": "2026-12-30T01:52:37Z",
    "peak": 163,
    "vod": "https://www.twitch.tv/videos/2972485336"
   },
