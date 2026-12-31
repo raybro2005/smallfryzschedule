@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T01:39:19Z",
+ "updatedAt": "2026-12-31T01:45:23Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -870,13 +870,12 @@
   {
    "d": "2026-12-30",
    "start": "21:38",
-   "dur": null,
+   "dur": 247,
    "title": "Guess the streamerr with @arky + 35",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🤔GUESS THE STREAMERR WITH @ARKY 🤔35% OFF GIFTED SUBS🤔LAST STREAM OF THE YEAR 🤔- !discord !youtube",
-   "seen": "2026-12-31T01:39:19Z",
    "peak": 281,
    "vod": "https://www.twitch.tv/videos/2973474200"
   },
