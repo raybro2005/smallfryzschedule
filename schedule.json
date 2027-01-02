@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T00:36:34Z",
+ "updatedAt": "2027-01-02T01:00:43Z",
  "trackedFrom": "2026-09-12",
  "streams": [
   {
@@ -882,13 +882,12 @@
   {
    "d": "2027-01-01",
    "start": "21:33",
-   "dur": null,
+   "dur": 208,
    "title": "2027 aux battles + music stream",
    "tags": [
     "Just Chatting"
    ],
    "raw": "🎺2027 AUX BATTLES🎺MUSIC STREAM🎺FIRST STREAM OF THE YEAR 🎺LOCKED IN ALL YEAR🎺- !discord !youtube",
-   "seen": "2027-01-02T00:36:34Z",
    "peak": 132,
    "vod": "https://www.twitch.tv/videos/2975261072"
   },
